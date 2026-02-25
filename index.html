@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="assets/students.css">
+</head>
+
+<body>
+
+  <main>
+    <nav>
+      <button class="btn-nav" id="ekleBtn">Öğrenci Ekle</button>
+
+      <form class="search-form" action="">
+        <input class="search-name" type="text" id="aramaInput" name="fname" placeholder="Aradığınız ismi yazınız.">
+        <input class="search-btn" type="submit" id="araBtn" value="Ara">
+        <input class="search-btn" type="submit" id="sifirlaBtn" value="Sıfırla">
+      </form>
+
+    </nav>
+
+    <div class="ogrenci-kart" id="ogrenciler">
+      <div class="ogrenci-kart-item">
+        <img src="${ogrenci.resim}" alt="${ogrenci.ad}">
+        <table>
+          <tr>
+            <th>AD:</th>
+            <td>${ogrenci.ad}</td>
+          </tr>
+          <tr>
+            <th>SOYAD:</th>
+            <td>${ogrenci.soyad}</td>
+          </tr>
+          <tr>
+            <th>YAŞ:</th>
+            <td>${ogrenci.yas}</td>
+          </tr>
+          <tr>
+            <th>CİNSİYET:</th>
+            <td>${ogrenci.cinsiyet}</td>
+          </tr>
+        </table>
+        <div class="buton-grup">
+          <button class="btn-style sil-btn" data-index="${index}">Sil</button>
+          <button class="btn-style duzenle-btn" data-index="${index}">Düzenle</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <script src="assets/student-automation.js"></script>
+</body>
+
+</html>
